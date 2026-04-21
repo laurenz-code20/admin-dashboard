@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>All Tickets</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 min-h-screen flex">
+
+<aside class="w-64 bg-[#1e3a8a] text-white flex flex-col min-h-screen sticky top-0">
+
+    <div class="p-6 text-2xl font-bold border-b border-blue-800">
+        MIS Admin Panel
+    </div>
+
+    <nav class="flex-1 p-4 space-y-2 text-sm">
+
+        <a href="admin-dashboard.html" class="flex items-center gap-3 w-full px-4 py-3 rounded-lg hover:bg-blue-700">
+            📊 Dashboard
+        </a>
+
+        <a href="admin-tickets.html" class="flex items-center gap-3 w-full px-4 py-3 rounded-lg hover:bg-blue-700">
+            🎫 All Tickets
+        </a>
+
+        <a href="admin-mytickets.html" class="flex items-center gap-3 w-full px-4 py-3 rounded-lg hover:bg-blue-700">
+            📁 My Tickets
+        </a>
+
+        <a href="admin-replies.html" class="flex items-center gap-3 w-full px-4 py-3 rounded-lg hover:bg-blue-700">
+            💬 Chats
+        </a>
+
+        <a href="admin-assign.html" class="flex items-center gap-3 w-full px-4 py-3 rounded-lg hover:bg-blue-700">
+            👤 Assign
+        </a>
+
+        <a href="admin-notifications.html" class="flex items-center gap-3 w-full px-4 py-3 rounded-lg hover:bg-blue-700">
+            🔔 Notifications
+        </a>
+
+
+
+        <a href="admin-reports.html" class="flex items-center gap-3 w-full px-4 py-3 rounded-lg hover:bg-blue-700">
+            📈 Reports
+        </a>
+
+
+
+        <a href="admin-devices.html" class="flex items-center gap-3 w-full px-4 py-3 rounded-lg hover:bg-blue-700">
+            🖥 Device Monitoring
+        </a>
+</aside>
+
+<main class="flex-1 p-8">
+    <h1 class="text-3xl font-bold mb-8">All Tickets</h1>
+
+    <table class="w-full bg-white rounded-2xl shadow-lg overflow-hidden text-left">
+        <thead class="bg-gray-200">
+            <tr>
+                <th class="p-4">ID</th>
+                <th class="p-4">Faculty</th>
+                <th class="p-4">Priority</th>
+                <th class="p-4">Status</th>
+                <th class="p-4">Action</th>
+            </tr>
+        </thead>
+        <tbody class="divide-y">
+            <tr class="hover:bg-gray-50">
+                <td class="p-4 font-semibold">#1023</td>
+                <td class="p-4">Prof. Santos</td>
+                <td class="p-4">
+                    <span class="px-3 py-1 rounded-full bg-red-100 text-red-600 text-sm">Urgent</span>
+                </td>
+                <td class="p-4 text-yellow-500 font-medium">Open</td>
+                <td class="p-4 space-x-2">
+                    <button class="bg-blue-600 text-white px-4 py-2 rounded-lg">View</button>
+                    <button class="bg-green-600 text-white px-4 py-2 rounded-lg">Resolve</button>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</main>
+</body>
+</html>
